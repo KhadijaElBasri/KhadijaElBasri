@@ -92,7 +92,7 @@ Projet de Machine Learning sur plus de 11 000 livres Goodreads : modèle **Rando
 
 `Python` `scikit-learn` `Random Forest` `Streamlit` `Power BI`
 
-[→ Dépôt](https://github.com/YOUR-USERNAME/readlytics)
+[→ Dépôt](https://github.com/KhadijaElBasri/readlytics)
 
 </details>
 
@@ -117,7 +117,7 @@ Application web de gestion des demandes et incidents informatiques : création e
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=f5a524&icon_color=2dd4bf&text_color=9fb4d9"/> <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=f5a524&text_color=9fb4d9"/>
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=KhadijaElBasri&show_icons=true&theme=transparent&hide_border=true&title_color=f5a524&icon_color=2dd4bf&text_color=9fb4d9"/> <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhadijaElBasri&layout=compact&theme=transparent&hide_border=true&title_color=f5a524&text_color=9fb4d9"/>
 
 </div>
 
